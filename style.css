@@ -67,3 +67,8 @@ footer.site p{margin-bottom:6px;font-size:14px}
 .badge.cat{background:#fff3d6;color:#b96a00}
 
 .cat-intro{line-height:1.65;margin:0 0 18px}
+
+/* Bulk printed pages — round green floating button */
+.bulk-float{position:fixed;right:16px;bottom:16px;width:84px;height:84px;border-radius:50%;background:#3aa655;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:13px;line-height:1.25;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.28);z-index:50}
+.bulk-float:hover{background:#2e8a45;color:#fff}
+@media(max-width:640px){.bulk-float{width:72px;height:72px;font-size:12px;right:12px;bottom:12px}}
