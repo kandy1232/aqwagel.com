@@ -17087,6 +17087,258 @@ const PRODUCTS = [
     payhipUrl: 'https://payhip.com/b/DdwSG',
     formats: 'SVG + PDF',
     sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'unicorn-inventor-workshop-two',
+    title: 'Unicorn Inventor Workshop Two',
+    description: 'Een gigantische zwart-wit kleurplaat van een eenhoorn-uitvinder in een werkplaats. Een slimme eenhoorn met een vergrootglas bestudeert plannen in een drukke werkplaats, met bouwtekeningen en klokken aan de muur, gereedschap op de werkbank, een vogel, een teddybeer, een speelgoedsoldaat, een hobbelpaard en planken vol speelgoed overal.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Sprookje & Eenhoorn',
+    collection: 'Fantasie & Avontuur',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 jaar',
+    image: '/images/unicorn-inventor-workshop-two.webp',
+    alt: 'Unicorn Inventor Workshop Two giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/OeckR',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'treehouse-village-unicorn-portrait',
+    title: 'Treehouse Village Unicorn Portrait',
+    description: 'Een gigantische zwart-wit kleurplaat van een boomhutdorp met een eenhoornportret. Een lachende eenhoorn zwaait vanuit een groot rond portret in het midden van een dorp van boomhutten die met bruggen en touwbruggen zijn verbonden, met glijbanen, schommels, een sportveld, een tuin, vogels, eekhoorns en een egel overal.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Sprookje & Eenhoorn',
+    collection: 'Fantasie & Avontuur',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 jaar',
+    image: '/images/treehouse-village-unicorn-portrait.webp',
+    alt: 'Treehouse Village Unicorn Portrait giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/VwpZN',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'rainbow-mushroom-village-fairies',
+    title: 'Rainbow Mushroom Village Fairies',
+    description: 'Een gigantische zwart-wit kleurplaat van een regenboog boven een paddenstoelendorp met feeën. Een grote regenboog spant zich over een paddenstoelendorp, met een eenhoorn, een fee, een uil op een drijvend bloemeneiland, vlinders, een vos, een eekhoorn, konijnen met paraplu’s en een egel in een boot op een beek overal.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Sprookje & Eenhoorn',
+    collection: 'Fantasie & Avontuur',
+    collectionSlug: 'fantasy-adventure',
+    age: '4-7',
+    ageLabel: '4-7 jaar',
+    image: '/images/rainbow-mushroom-village-fairies.webp',
+    alt: 'Rainbow Mushroom Village Fairies giant coloring poster for kids ages 4-7 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/mKj5U',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'balloon-journey-five-panels',
+    title: 'Balloon Journey Five Panels',
+    description: 'Een gigantische zwart-wit kleurplaat van een ballonreis in vijf scènes. Vijf scènes vertellen een ballonreis — een eenhoorn en een luchtballon in een zonnige weide, besneeuwde bergen met beren en adelaars, een woestijn met een kameel en stokstaartjes, een jungle met apen en een olifant, en een grote boom bij zonsopgang — met konijnen, vogels, een schildpad, een cactus en een egel overal.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Sprookje & Eenhoorn',
+    collection: 'Fantasie & Avontuur',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 jaar',
+    image: '/images/balloon-journey-five-panels.webp',
+    alt: 'Balloon Journey Five Panels giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/awKID',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'superhero-unicorn-mushroom-village',
+    title: 'Superhero Unicorn Mushroom Village',
+    description: 'Een gigantische zwart-wit kleurplaat van een superheld-eenhoorn in een paddenstoelendorp. Een dappere eenhoorn met een masker en een sterrencape staat in een paddenstoelendorp, met een kat in een boom, een hond als verslaggever met een notitieboek, een uil met een camera, een muis, een konijn in een paddenstoelenhuis en bloemen overal.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Sprookje & Eenhoorn',
+    collection: 'Fantasie & Avontuur',
+    collectionSlug: 'fantasy-adventure',
+    age: '4-7',
+    ageLabel: '4-7 jaar',
+    image: '/images/superhero-unicorn-mushroom-village.webp',
+    alt: 'Superhero Unicorn Mushroom Village giant coloring poster for kids ages 4-7 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/mO5c0',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'unicorn-bubble-bath-friends',
+    title: 'Unicorn Bubble Bath Friends',
+    description: 'Een gigantische zwart-wit kleurplaat van een eenhoorn die met vrienden een schuimbad neemt. Een vrolijke eenhoorn spettert in een grote houten kuip, met een kikker met een borstel, een eend, een muis die de eenhoorn borstelt, een eekhoorn die uit een fles schenkt, bellen, handdoeken aan een lijn en bloemen overal.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Sprookje & Eenhoorn',
+    collection: 'Fantasie & Avontuur',
+    collectionSlug: 'fantasy-adventure',
+    age: '4-7',
+    ageLabel: '4-7 jaar',
+    image: '/images/unicorn-bubble-bath-friends.webp',
+    alt: 'Unicorn Bubble Bath Friends giant coloring poster for kids ages 4-7 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/M0C7R',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'unicorn-subway-commute',
+    title: 'Unicorn Subway Commute',
+    description: 'Een gigantische zwart-wit kleurplaat van een eenhoorn die met dierenforenzen de metro neemt. Een vermoeide eenhoorn met een stropdas en een aktetas staat in een volle metro, met een mol die een krant leest, een das met een laptop, een uil die een boek leest, een beer, een konijn, een hert, een wasbeer, een pinguïn en egels overal.',
+    category: 'city-traffic',
+    categoryLabel: 'Stad & Verkeer',
+    collection: 'Voertuigen & Ontdekken',
+    collectionSlug: 'vehicles-exploration',
+    age: '8-12',
+    ageLabel: '8-12 jaar',
+    image: '/images/unicorn-subway-commute.webp',
+    alt: 'Unicorn Subway Commute giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/MxnsE',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'unicorn-chef-pizza-kitchen',
+    title: 'Unicorn Chef Pizza Kitchen',
+    description: 'Een gigantische zwart-wit kleurplaat van een eenhoorn-kok die pizza maakt in een drukke keuken. Een lachende eenhoorn-kok met een hoge hoed gooit pizzadeeg in de lucht, met een beer bij de bakstenen oven, konijnen die pizza’s maken, een muizen-kok, honden en een beer die aan tafels eten, en planken met potten, pannen en pizzaovens overal.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Sprookje & Eenhoorn',
+    collection: 'Fantasie & Avontuur',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 jaar',
+    image: '/images/unicorn-chef-pizza-kitchen.webp',
+    alt: 'Unicorn Chef Pizza Kitchen giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/u70nV',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'rainbow-garden-cloud-painter',
+    title: 'Rainbow Garden Cloud Painter',
+    description: 'Een gigantische zwart-wit kleurplaat van een wolk die een regenboog boven een tuin schildert. Een lachende wolk met een penseel schildert een grote regenboog boven een tuin, met regen aan de ene kant en zon aan de andere, een boomhut in een boom, een vlieger, een slak, een vogelnest, een kronkelend pad en een brug over een beek overal.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Sprookje & Eenhoorn',
+    collection: 'Fantasie & Avontuur',
+    collectionSlug: 'fantasy-adventure',
+    age: '4-7',
+    ageLabel: '4-7 jaar',
+    image: '/images/rainbow-garden-cloud-painter.webp',
+    alt: 'Rainbow Garden Cloud Painter giant coloring poster for kids ages 4-7 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/w72oe',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'rainbow-eco-village-science',
+    title: 'Rainbow Eco Village Science',
+    description: 'Een gigantische zwart-wit kleurplaat van een regenboog boven een ecodorp vol wetenschap. Een grote regenboog spant zich over een dorp dat op zon en wind draait, met een met bladeren bedekte wetenschapsfiguur met een vergrootglas, regen en een waterkringloop, zonnepanelen, een windturbine, een observatorium, een prisma, een weerstation en een kikker overal.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Sprookje & Eenhoorn',
+    collection: 'Fantasie & Avontuur',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 jaar',
+    image: '/images/rainbow-eco-village-science.webp',
+    alt: 'Rainbow Eco Village Science giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/qfawc',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'unicorn-forest-school-numbers',
+    title: 'Unicorn Forest School Numbers',
+    description: 'Een gigantische zwart-wit kleurplaat van een eenhoorn-bosschool met cijfers. Een kleine eenhoorn telt cijfers in een bosschool, met een schildpad die een boek leest, kikkers die muziek spelen op waterlelies, konijnen op kussens, een uil als leraar, een hert, een gevleugelde eenhoorn, vormen in een wolk, zonnebloemen en een schoolbord overal.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Sprookje & Eenhoorn',
+    collection: 'Fantasie & Avontuur',
+    collectionSlug: 'fantasy-adventure',
+    age: '4-7',
+    ageLabel: '4-7 jaar',
+    image: '/images/unicorn-forest-school-numbers.webp',
+    alt: 'Unicorn Forest School Numbers giant coloring poster for kids ages 4-7 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/9jgA8',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'seacorn-underwater-city',
+    title: 'Seacorn Underwater City',
+    description: 'Een gigantische zwart-wit kleurplaat van een zee-eenhoorn die door een onderwaterstad zwemt. Een zee-eenhoorn met een duikmasker zwemt door een stad onder de zee, met koraalhuizen, een klokkentoren, een kleine onderzeeër, een octopus, schildpadden, een haai, een scheepswrak en een speeltuinglijbaan overal.',
+    category: 'mermaids',
+    categoryLabel: 'Zeemeerminnen',
+    collection: 'Fantasie & Avontuur',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 jaar',
+    image: '/images/seacorn-underwater-city.webp',
+    alt: 'Seacorn Underwater City giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/yhCG9',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'unicorn-lantern-market-night',
+    title: 'Unicorn Lantern Market Night',
+    description: 'Een gigantische zwart-wit kleurplaat van een eenhoorn op een lantaarnmarkt ’s nachts. Een eenhoorn houdt een lantaarn met een patroon vast op een nachtmarkt vol hangende papieren lantaarns, met een aap met een kristallen bol, een beer die kookt, een konijn met een trommel, een muizen-kok, kraampjes met fruit en eten en hangende banieren overal.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Sprookje & Eenhoorn',
+    collection: 'Fantasie & Avontuur',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 jaar',
+    image: '/images/unicorn-lantern-market-night.webp',
+    alt: 'Unicorn Lantern Market Night giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/QSKjx',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'ornate-unicorn-garden-bridge',
+    title: 'Ornate Unicorn Garden Bridge',
+    description: 'Een gigantische zwart-wit kleurplaat van een versierde eenhoorn op een brug in een bloementuin. Een eenhoorn met een vacht met een patroon staat op een houten brug over een vijver in een tuin vol bloemen, met versierde poorten, een slak, een kikker, een libel, een vogelnest, een spinnenweb en paddenstoelen overal.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Sprookje & Eenhoorn',
+    collection: 'Fantasie & Avontuur',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 jaar',
+    image: '/images/ornate-unicorn-garden-bridge.webp',
+    alt: 'Ornate Unicorn Garden Bridge giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/SNBuT',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
   }
 ];
 
@@ -17116,3 +17368,43 @@ if (typeof window !== 'undefined') {
   window.getProductsByCollection = getProductsByCollection;
   window.getProductsByAge = getProductsByAge;
 }
+
+/* Bulk printed pages — round green floating button (added 4 Dec 2026) */
+(function () {
+  var path = window.location.pathname || '';
+  var loc = 'en-us';
+  if (path.indexOf('/en-gb/') === 0) loc = 'en-gb';
+  else if (path.indexOf('/de/') === 0) loc = 'de';
+  else if (path.indexOf('/fr/') === 0) loc = 'fr';
+  else if (path.indexOf('/nl/') === 0) loc = 'nl';
+  else if (path.indexOf('/it/') === 0) loc = 'it';
+  else if (path.indexOf('/es/') === 0) loc = 'es';
+  else if (path.indexOf('/ar/') === 0) loc = 'ar';
+  var labels = {
+    'en-us': 'Bulk Print', 'en-gb': 'Bulk Print', 'de': 'Bulk-Druck',
+    'fr': 'Impression gros', 'nl': 'Bulk print', 'it': 'Stampa bulk',
+    'es': 'Impresion bulk', 'ar': 'طباعة بالجملة'
+  };
+  var titles = {
+    'en-us': 'Need printed pages in bulk? See bulk printing and shipping rates',
+    'en-gb': 'Need printed pages in bulk? See bulk printing and shipping rates',
+    'de': 'Gedruckte Seiten in großen Mengen? Großdruck und Versandpreise ansehen',
+    'fr': 'Besoin de pages imprimées en grande quantité ? Voir les tarifs',
+    'nl': 'Gedrukte pagina\'s in bulk nodig? Bekijk de tarieven',
+    'it': 'Hai bisogno di pagine stampate in grandi quantità? Vedi i prezzi',
+    'es': '¿Necesitas páginas impresas al por mayor? Ver precios',
+    'ar': 'هل تحتاج إلى صفحات مطبوعة بكميات كبيرة؟ شاهد الأسعار'
+  };
+  function addBtn() {
+    if (!document.body || document.querySelector('.bulk-float')) return;
+    var a = document.createElement('a');
+    a.href = 'bulk-printed-coloring-pages.html';
+    a.className = 'bulk-float';
+    a.textContent = labels[loc] || labels['en-us'];
+    a.setAttribute('aria-label', titles[loc] || titles['en-us']);
+    a.setAttribute('title', titles[loc] || titles['en-us']);
+    document.body.appendChild(a);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addBtn);
+  else addBtn();
+})();
