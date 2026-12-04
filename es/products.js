@@ -17087,6 +17087,258 @@ const PRODUCTS = [
     payhipUrl: 'https://payhip.com/b/DdwSG',
     formats: 'SVG + PDF',
     sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'unicorn-inventor-workshop-two',
+    title: 'Unicorn Inventor Workshop Two',
+    description: 'Un dibujo gigante para colorear en blanco y negro de un unicornio inventor en un taller. Un unicornio listo con una lupa estudia planos en un taller con mucha actividad, con planos y relojes en la pared, herramientas sobre el banco, un pájaro, un osito de peluche, un soldado de juguete, un caballo balancín y estantes de juguetes por todas partes.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Cuento de hadas y Unicornio',
+    collection: 'Fantasía y Aventura',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 años',
+    image: '/images/unicorn-inventor-workshop-two.webp',
+    alt: 'Unicorn Inventor Workshop Two giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/OeckR',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'treehouse-village-unicorn-portrait',
+    title: 'Treehouse Village Unicorn Portrait',
+    description: 'Un dibujo gigante para colorear en blanco y negro de un pueblo de casas en los árboles con un retrato de unicornio. Un unicornio sonriente saluda desde un gran retrato redondo en medio de un pueblo de casas en los árboles unidas por puentes y pasarelas de cuerda, con toboganes, columpios, una cancha de deportes, un jardín, pájaros, ardillas y un erizo por todas partes.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Cuento de hadas y Unicornio',
+    collection: 'Fantasía y Aventura',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 años',
+    image: '/images/treehouse-village-unicorn-portrait.webp',
+    alt: 'Treehouse Village Unicorn Portrait giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/VwpZN',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'rainbow-mushroom-village-fairies',
+    title: 'Rainbow Mushroom Village Fairies',
+    description: 'Un dibujo gigante para colorear en blanco y negro de un arcoíris sobre un pueblo de setas con hadas. Un gran arcoíris se extiende sobre un pueblo de setas, con un unicornio, un hada, un búho en una isla flotante de flores, mariposas, un zorro, una ardilla, conejos con paraguas y un erizo en un bote en un arroyo por todas partes.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Cuento de hadas y Unicornio',
+    collection: 'Fantasía y Aventura',
+    collectionSlug: 'fantasy-adventure',
+    age: '4-7',
+    ageLabel: '4-7 años',
+    image: '/images/rainbow-mushroom-village-fairies.webp',
+    alt: 'Rainbow Mushroom Village Fairies giant coloring poster for kids ages 4-7 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/mKj5U',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'balloon-journey-five-panels',
+    title: 'Balloon Journey Five Panels',
+    description: 'Un dibujo gigante para colorear en blanco y negro de un viaje en globo en cinco escenas. Cinco escenas cuentan un viaje en globo — un unicornio y un globo aerostático en un prado soleado, montañas nevadas con osos y águilas, un desierto con un camello y suricatos, una selva con monos y un elefante, y un gran árbol al amanecer — con conejos, pájaros, una tortuga, un cactus y un erizo por todas partes.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Cuento de hadas y Unicornio',
+    collection: 'Fantasía y Aventura',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 años',
+    image: '/images/balloon-journey-five-panels.webp',
+    alt: 'Balloon Journey Five Panels giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/awKID',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'superhero-unicorn-mushroom-village',
+    title: 'Superhero Unicorn Mushroom Village',
+    description: 'Un dibujo gigante para colorear en blanco y negro de un unicornio superhéroe en un pueblo de setas. Un unicornio valiente con una máscara y una capa de estrellas está en un pueblo de setas, con un gato en un árbol, un perro reportero con una libreta, un búho con una cámara, un ratón, un conejo en una casa seta y flores por todas partes.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Cuento de hadas y Unicornio',
+    collection: 'Fantasía y Aventura',
+    collectionSlug: 'fantasy-adventure',
+    age: '4-7',
+    ageLabel: '4-7 años',
+    image: '/images/superhero-unicorn-mushroom-village.webp',
+    alt: 'Superhero Unicorn Mushroom Village giant coloring poster for kids ages 4-7 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/mO5c0',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'unicorn-bubble-bath-friends',
+    title: 'Unicorn Bubble Bath Friends',
+    description: 'Un dibujo gigante para colorear en blanco y negro de un unicornio que toma un baño de burbujas con amigos. Un unicornio alegre chapotea en una gran tina de madera, con una rana con un cepillo, un pato, un ratón que cepilla al unicornio, una ardilla que vierte de una botella, burbujas, toallas en una cuerda y flores por todas partes.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Cuento de hadas y Unicornio',
+    collection: 'Fantasía y Aventura',
+    collectionSlug: 'fantasy-adventure',
+    age: '4-7',
+    ageLabel: '4-7 años',
+    image: '/images/unicorn-bubble-bath-friends.webp',
+    alt: 'Unicorn Bubble Bath Friends giant coloring poster for kids ages 4-7 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/M0C7R',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'unicorn-subway-commute',
+    title: 'Unicorn Subway Commute',
+    description: 'Un dibujo gigante para colorear en blanco y negro de un unicornio que viaja en metro con animales viajeros. Un unicornio cansado con corbata y maletín está en un vagón de metro lleno de gente, con un topo que lee un periódico, un tejón con una computadora portátil, un búho que lee un libro, un oso, un conejo, un ciervo, un mapache, un pingüino y erizos por todas partes.',
+    category: 'city-traffic',
+    categoryLabel: 'Ciudad y Tráfico',
+    collection: 'Vehículos y Exploración',
+    collectionSlug: 'vehicles-exploration',
+    age: '8-12',
+    ageLabel: '8-12 años',
+    image: '/images/unicorn-subway-commute.webp',
+    alt: 'Unicorn Subway Commute giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/MxnsE',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'unicorn-chef-pizza-kitchen',
+    title: 'Unicorn Chef Pizza Kitchen',
+    description: 'Un dibujo gigante para colorear en blanco y negro de un unicornio chef que hace pizza en una cocina con mucha actividad. Un unicornio chef sonriente con un gorro alto lanza masa de pizza al aire, con un oso en el horno de ladrillo, conejos que hacen pizzas, un ratón chef, perros y un oso que comen en las mesas, y estantes de frascos, sartenes y hornos de pizza por todas partes.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Cuento de hadas y Unicornio',
+    collection: 'Fantasía y Aventura',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 años',
+    image: '/images/unicorn-chef-pizza-kitchen.webp',
+    alt: 'Unicorn Chef Pizza Kitchen giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/u70nV',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'rainbow-garden-cloud-painter',
+    title: 'Rainbow Garden Cloud Painter',
+    description: 'Un dibujo gigante para colorear en blanco y negro de una nube que pinta un arcoíris sobre un jardín. Una nube sonriente con un pincel pinta un gran arcoíris sobre un jardín, con lluvia de un lado y sol del otro, una casa en un árbol, una cometa, un caracol, un nido de pájaro, un camino sinuoso y un puente sobre un arroyo por todas partes.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Cuento de hadas y Unicornio',
+    collection: 'Fantasía y Aventura',
+    collectionSlug: 'fantasy-adventure',
+    age: '4-7',
+    ageLabel: '4-7 años',
+    image: '/images/rainbow-garden-cloud-painter.webp',
+    alt: 'Rainbow Garden Cloud Painter giant coloring poster for kids ages 4-7 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/w72oe',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'rainbow-eco-village-science',
+    title: 'Rainbow Eco Village Science',
+    description: 'Un dibujo gigante para colorear en blanco y negro de un arcoíris sobre un ecopueblo lleno de ciencia. Un gran arcoíris se extiende sobre un pueblo que funciona con sol y viento, con una figura de ciencia cubierta de hojas con una lupa, lluvia y un ciclo del agua, paneles solares, una turbina eólica, un observatorio, un prisma, una estación meteorológica y una rana por todas partes.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Cuento de hadas y Unicornio',
+    collection: 'Fantasía y Aventura',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 años',
+    image: '/images/rainbow-eco-village-science.webp',
+    alt: 'Rainbow Eco Village Science giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/qfawc',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'unicorn-forest-school-numbers',
+    title: 'Unicorn Forest School Numbers',
+    description: 'Un dibujo gigante para colorear en blanco y negro de una escuela de bosque de unicornios con números. Un pequeño unicornio cuenta números en una escuela de bosque, con una tortuga que lee un libro, ranas que tocan música sobre nenúfares, conejos sobre cojines, un búho maestro, un ciervo, un unicornio alado, formas en una nube, girasoles y una pizarra por todas partes.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Cuento de hadas y Unicornio',
+    collection: 'Fantasía y Aventura',
+    collectionSlug: 'fantasy-adventure',
+    age: '4-7',
+    ageLabel: '4-7 años',
+    image: '/images/unicorn-forest-school-numbers.webp',
+    alt: 'Unicorn Forest School Numbers giant coloring poster for kids ages 4-7 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/9jgA8',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'seacorn-underwater-city',
+    title: 'Seacorn Underwater City',
+    description: 'Un dibujo gigante para colorear en blanco y negro de un unicornio marino que nada por una ciudad submarina. Un unicornio marino con una máscara de buceo nada por una ciudad bajo el mar, con casas de coral, una torre de reloj, un pequeño submarino, un pulpo, tortugas, un tiburón, un barco hundido y un tobogán de juegos por todas partes.',
+    category: 'mermaids',
+    categoryLabel: 'Sirenas',
+    collection: 'Fantasía y Aventura',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 años',
+    image: '/images/seacorn-underwater-city.webp',
+    alt: 'Seacorn Underwater City giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/yhCG9',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'unicorn-lantern-market-night',
+    title: 'Unicorn Lantern Market Night',
+    description: 'Un dibujo gigante para colorear en blanco y negro de un unicornio en un mercado de faroles de noche. Un unicornio sostiene un farol con dibujos en un mercado nocturno lleno de faroles de papel colgantes, con un mono con una bola de cristal, un oso que cocina, un conejo con un tambor, un ratón chef, puestos de fruta y comida y pancartas colgantes por todas partes.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Cuento de hadas y Unicornio',
+    collection: 'Fantasía y Aventura',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 años',
+    image: '/images/unicorn-lantern-market-night.webp',
+    alt: 'Unicorn Lantern Market Night giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/QSKjx',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
+  },
+  {
+    id: 'ornate-unicorn-garden-bridge',
+    title: 'Ornate Unicorn Garden Bridge',
+    description: 'Un dibujo gigante para colorear en blanco y negro de un unicornio decorado en un puente en un jardín de flores. Un unicornio con un pelaje decorado está sobre un puente de madera sobre un estanque en un jardín lleno de flores, con puertas decoradas, un caracol, una rana, una libélula, un nido de pájaro, una telaraña y setas por todas partes.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'Cuento de hadas y Unicornio',
+    collection: 'Fantasía y Aventura',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 años',
+    image: '/images/ornate-unicorn-garden-bridge.webp',
+    alt: 'Ornate Unicorn Garden Bridge giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/SNBuT',
+    formats: 'SVG + PDF',
+    sizes: '3 x 1,5 ft (90 x 45 cm), 6 x 3 ft, 8 x 4 ft, 12 x 6 ft'
   }
 ];
 
@@ -17116,3 +17368,43 @@ if (typeof window !== 'undefined') {
   window.getProductsByCollection = getProductsByCollection;
   window.getProductsByAge = getProductsByAge;
 }
+
+/* Bulk printed pages — round green floating button (added 4 Dec 2026) */
+(function () {
+  var path = window.location.pathname || '';
+  var loc = 'en-us';
+  if (path.indexOf('/en-gb/') === 0) loc = 'en-gb';
+  else if (path.indexOf('/de/') === 0) loc = 'de';
+  else if (path.indexOf('/fr/') === 0) loc = 'fr';
+  else if (path.indexOf('/nl/') === 0) loc = 'nl';
+  else if (path.indexOf('/it/') === 0) loc = 'it';
+  else if (path.indexOf('/es/') === 0) loc = 'es';
+  else if (path.indexOf('/ar/') === 0) loc = 'ar';
+  var labels = {
+    'en-us': 'Bulk Print', 'en-gb': 'Bulk Print', 'de': 'Bulk-Druck',
+    'fr': 'Impression gros', 'nl': 'Bulk print', 'it': 'Stampa bulk',
+    'es': 'Impresion bulk', 'ar': 'طباعة بالجملة'
+  };
+  var titles = {
+    'en-us': 'Need printed pages in bulk? See bulk printing and shipping rates',
+    'en-gb': 'Need printed pages in bulk? See bulk printing and shipping rates',
+    'de': 'Gedruckte Seiten in großen Mengen? Großdruck und Versandpreise ansehen',
+    'fr': 'Besoin de pages imprimées en grande quantité ? Voir les tarifs',
+    'nl': 'Gedrukte pagina\'s in bulk nodig? Bekijk de tarieven',
+    'it': 'Hai bisogno di pagine stampate in grandi quantità? Vedi i prezzi',
+    'es': '¿Necesitas páginas impresas al por mayor? Ver precios',
+    'ar': 'هل تحتاج إلى صفحات مطبوعة بكميات كبيرة؟ شاهد الأسعار'
+  };
+  function addBtn() {
+    if (!document.body || document.querySelector('.bulk-float')) return;
+    var a = document.createElement('a');
+    a.href = 'bulk-printed-coloring-pages.html';
+    a.className = 'bulk-float';
+    a.textContent = labels[loc] || labels['en-us'];
+    a.setAttribute('aria-label', titles[loc] || titles['en-us']);
+    a.setAttribute('title', titles[loc] || titles['en-us']);
+    document.body.appendChild(a);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addBtn);
+  else addBtn();
+})();
