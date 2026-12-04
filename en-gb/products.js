@@ -17368,3 +17368,43 @@ if (typeof window !== 'undefined') {
   window.getProductsByCollection = getProductsByCollection;
   window.getProductsByAge = getProductsByAge;
 }
+
+/* Bulk printed pages — round green floating button (added 4 Dec 2026) */
+(function () {
+  var path = window.location.pathname || '';
+  var loc = 'en-us';
+  if (path.indexOf('/en-gb/') === 0) loc = 'en-gb';
+  else if (path.indexOf('/de/') === 0) loc = 'de';
+  else if (path.indexOf('/fr/') === 0) loc = 'fr';
+  else if (path.indexOf('/nl/') === 0) loc = 'nl';
+  else if (path.indexOf('/it/') === 0) loc = 'it';
+  else if (path.indexOf('/es/') === 0) loc = 'es';
+  else if (path.indexOf('/ar/') === 0) loc = 'ar';
+  var labels = {
+    'en-us': 'Bulk Print', 'en-gb': 'Bulk Print', 'de': 'Bulk-Druck',
+    'fr': 'Impression gros', 'nl': 'Bulk print', 'it': 'Stampa bulk',
+    'es': 'Impresion bulk', 'ar': 'طباعة بالجملة'
+  };
+  var titles = {
+    'en-us': 'Need printed pages in bulk? See bulk printing and shipping rates',
+    'en-gb': 'Need printed pages in bulk? See bulk printing and shipping rates',
+    'de': 'Gedruckte Seiten in großen Mengen? Großdruck und Versandpreise ansehen',
+    'fr': 'Besoin de pages imprimées en grande quantité ? Voir les tarifs',
+    'nl': 'Gedrukte pagina\'s in bulk nodig? Bekijk de tarieven',
+    'it': 'Hai bisogno di pagine stampate in grandi quantità? Vedi i prezzi',
+    'es': '¿Necesitas páginas impresas al por mayor? Ver precios',
+    'ar': 'هل تحتاج إلى صفحات مطبوعة بكميات كبيرة؟ شاهد الأسعار'
+  };
+  function addBtn() {
+    if (!document.body || document.querySelector('.bulk-float')) return;
+    var a = document.createElement('a');
+    a.href = 'bulk-printed-coloring-pages.html';
+    a.className = 'bulk-float';
+    a.textContent = labels[loc] || labels['en-us'];
+    a.setAttribute('aria-label', titles[loc] || titles['en-us']);
+    a.setAttribute('title', titles[loc] || titles['en-us']);
+    document.body.appendChild(a);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addBtn);
+  else addBtn();
+})();
