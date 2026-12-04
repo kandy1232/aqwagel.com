@@ -17087,6 +17087,258 @@ const PRODUCTS = [
     payhipUrl: 'https://payhip.com/b/DdwSG',
     formats: 'SVG + PDF',
     sizes: '3 × 1.5 قدم (90 × 45 سم)، 6 × 3 قدم، 8 × 4 قدم، 12 × 6 قدم'
+  },
+  {
+    id: 'unicorn-inventor-workshop-two',
+    title: 'Unicorn Inventor Workshop Two',
+    description: 'صفحة تلوين كبيرة بالأبيض والأسود لوحيد قرن مخترع في ورشة. وحيد قرن ذكي مع عدسة مكبرة يدرس مخططات في ورشة مزدحمة، مع مخططات وساعات على الحائط وأدوات على الطاولة وطائر ودمية دب وجندي لعبة وحصان هزاز ورفوف ألعاب في كل مكان.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'الحكاية الخيالية واليونيكورن',
+    collection: 'الخيال والمغامرة',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 سنة',
+    image: '/images/unicorn-inventor-workshop-two.webp',
+    alt: 'Unicorn Inventor Workshop Two giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/OeckR',
+    formats: 'SVG + PDF',
+    sizes: '3 × 1.5 قدم (90 × 45 سم)، 6 × 3 قدم، 8 × 4 قدم، 12 × 6 قدم'
+  },
+  {
+    id: 'treehouse-village-unicorn-portrait',
+    title: 'Treehouse Village Unicorn Portrait',
+    description: 'صفحة تلوين كبيرة بالأبيض والأسود لقرية بيوت شجرة مع صورة وحيد قرن. وحيد قرن مبتسم يلوح من صورة دائرية كبيرة في وسط قرية بيوت شجرة تربطها جسور وممرات حبال، مع زلاقات وأراجيح وملعب رياضي وحديقة وطيور وسناجب وقنفذ في كل مكان.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'الحكاية الخيالية واليونيكورن',
+    collection: 'الخيال والمغامرة',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 سنة',
+    image: '/images/treehouse-village-unicorn-portrait.webp',
+    alt: 'Treehouse Village Unicorn Portrait giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/VwpZN',
+    formats: 'SVG + PDF',
+    sizes: '3 × 1.5 قدم (90 × 45 سم)، 6 × 3 قدم، 8 × 4 قدم، 12 × 6 قدم'
+  },
+  {
+    id: 'rainbow-mushroom-village-fairies',
+    title: 'Rainbow Mushroom Village Fairies',
+    description: 'صفحة تلوين كبيرة بالأبيض والأسود لقوس قزح فوق قرية فطر مع جنيات. قوس قزح كبير يمتد فوق قرية فطر، مع وحيد قرن وجنية وبومة على جزيرة عائمة من الزهور وفراشات وثعلب وسنجاب وأرانب مع مظلات وقنفذ في قارب على جدول في كل مكان.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'الحكاية الخيالية واليونيكورن',
+    collection: 'الخيال والمغامرة',
+    collectionSlug: 'fantasy-adventure',
+    age: '4-7',
+    ageLabel: '4-7 سنوات',
+    image: '/images/rainbow-mushroom-village-fairies.webp',
+    alt: 'Rainbow Mushroom Village Fairies giant coloring poster for kids ages 4-7 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/mKj5U',
+    formats: 'SVG + PDF',
+    sizes: '3 × 1.5 قدم (90 × 45 سم)، 6 × 3 قدم، 8 × 4 قدم، 12 × 6 قدم'
+  },
+  {
+    id: 'balloon-journey-five-panels',
+    title: 'Balloon Journey Five Panels',
+    description: 'صفحة تلوين كبيرة بالأبيض والأسود لرحلة منطاد في خمسة مشاهد. خمسة مشاهد تحكي رحلة منطاد — وحيد قرن ومنطاد هواء ساخن في مرج مشمس وجبال مغطاة بالثلج مع دببة ونسور وصحراء مع جمل وحيوانات السرقاط وغابة مع قرود وفيل وشجرة كبيرة عند شروق الشمس — مع أرانب وطيور وسلحفاة وصبار وقنفذ في كل مكان.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'الحكاية الخيالية واليونيكورن',
+    collection: 'الخيال والمغامرة',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 سنة',
+    image: '/images/balloon-journey-five-panels.webp',
+    alt: 'Balloon Journey Five Panels giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/awKID',
+    formats: 'SVG + PDF',
+    sizes: '3 × 1.5 قدم (90 × 45 سم)، 6 × 3 قدم، 8 × 4 قدم، 12 × 6 قدم'
+  },
+  {
+    id: 'superhero-unicorn-mushroom-village',
+    title: 'Superhero Unicorn Mushroom Village',
+    description: 'صفحة تلوين كبيرة بالأبيض والأسود لوحيد قرن بطل خارق في قرية فطر. وحيد قرن شجاع مع قناع وعباءة نجوم يقف في قرية فطر، مع قطة على شجرة وكلب مراسل مع دفتر وبومة مع كاميرا وفأر وأرنب في بيت فطر وزهور في كل مكان.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'الحكاية الخيالية واليونيكورن',
+    collection: 'الخيال والمغامرة',
+    collectionSlug: 'fantasy-adventure',
+    age: '4-7',
+    ageLabel: '4-7 سنوات',
+    image: '/images/superhero-unicorn-mushroom-village.webp',
+    alt: 'Superhero Unicorn Mushroom Village giant coloring poster for kids ages 4-7 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/mO5c0',
+    formats: 'SVG + PDF',
+    sizes: '3 × 1.5 قدم (90 × 45 سم)، 6 × 3 قدم، 8 × 4 قدم، 12 × 6 قدم'
+  },
+  {
+    id: 'unicorn-bubble-bath-friends',
+    title: 'Unicorn Bubble Bath Friends',
+    description: 'صفحة تلوين كبيرة بالأبيض والأسود لوحيد قرن يستحم في حمام فقاعات مع أصدقاء. وحيد قرن سعيد يرش الماء في حوض خشبي كبير، مع ضفدع مع فرشاة وبطة وفأر يفرش وحيد القرن وسنجاب يسكب من زجاجة وفقاعات ومناشف على حبل وزهور في كل مكان.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'الحكاية الخيالية واليونيكورن',
+    collection: 'الخيال والمغامرة',
+    collectionSlug: 'fantasy-adventure',
+    age: '4-7',
+    ageLabel: '4-7 سنوات',
+    image: '/images/unicorn-bubble-bath-friends.webp',
+    alt: 'Unicorn Bubble Bath Friends giant coloring poster for kids ages 4-7 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/M0C7R',
+    formats: 'SVG + PDF',
+    sizes: '3 × 1.5 قدم (90 × 45 سم)، 6 × 3 قدم، 8 × 4 قدم، 12 × 6 قدم'
+  },
+  {
+    id: 'unicorn-subway-commute',
+    title: 'Unicorn Subway Commute',
+    description: 'صفحة تلوين كبيرة بالأبيض والأسود لوحيد قرن يركب مترو الأنفاق مع حيوانات مسافرة. وحيد قرن متعب مع ربطة عنق وحقيبة يقف في عربة مترو مزدحمة، مع خلد يقرأ جريدة وغرير مع حاسوب محمول وبومة تقرأ كتابا ودب وأرنب وغزال وراكون وبطريق وقنافذ في كل مكان.',
+    category: 'city-traffic',
+    categoryLabel: 'المدينة والمرور',
+    collection: 'المركبات والاستكشاف',
+    collectionSlug: 'vehicles-exploration',
+    age: '8-12',
+    ageLabel: '8-12 سنة',
+    image: '/images/unicorn-subway-commute.webp',
+    alt: 'Unicorn Subway Commute giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/MxnsE',
+    formats: 'SVG + PDF',
+    sizes: '3 × 1.5 قدم (90 × 45 سم)، 6 × 3 قدم، 8 × 4 قدم، 12 × 6 قدم'
+  },
+  {
+    id: 'unicorn-chef-pizza-kitchen',
+    title: 'Unicorn Chef Pizza Kitchen',
+    description: 'صفحة تلوين كبيرة بالأبيض والأسود لوحيد قرن طاه يصنع بيتزا في مطبخ مزدحم. وحيد قرن طاه مبتسم مع قبعة طويلة يرمي عجينة بيتزا في الهواء، مع دب عند فرن الطوب وأرانب تصنع بيتزا وفأر طاه وكلاب ودب يأكلون على الطاولات ورفوف جرار ومقالي وأفران بيتزا في كل مكان.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'الحكاية الخيالية واليونيكورن',
+    collection: 'الخيال والمغامرة',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 سنة',
+    image: '/images/unicorn-chef-pizza-kitchen.webp',
+    alt: 'Unicorn Chef Pizza Kitchen giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/u70nV',
+    formats: 'SVG + PDF',
+    sizes: '3 × 1.5 قدم (90 × 45 سم)، 6 × 3 قدم، 8 × 4 قدم، 12 × 6 قدم'
+  },
+  {
+    id: 'rainbow-garden-cloud-painter',
+    title: 'Rainbow Garden Cloud Painter',
+    description: 'صفحة تلوين كبيرة بالأبيض والأسود لسحابة ترسم قوس قزح فوق حديقة. سحابة مبتسمة مع فرشاة ترسم قوس قزح كبيرا فوق حديقة، مع مطر على جانب وشمس على الجانب الآخر وبيت شجرة في شجرة وطائرة ورقية وحلزون وعش طائر وطريق متعرج وجسر فوق جدول في كل مكان.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'الحكاية الخيالية واليونيكورن',
+    collection: 'الخيال والمغامرة',
+    collectionSlug: 'fantasy-adventure',
+    age: '4-7',
+    ageLabel: '4-7 سنوات',
+    image: '/images/rainbow-garden-cloud-painter.webp',
+    alt: 'Rainbow Garden Cloud Painter giant coloring poster for kids ages 4-7 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/w72oe',
+    formats: 'SVG + PDF',
+    sizes: '3 × 1.5 قدم (90 × 45 سم)، 6 × 3 قدم، 8 × 4 قدم، 12 × 6 قدم'
+  },
+  {
+    id: 'rainbow-eco-village-science',
+    title: 'Rainbow Eco Village Science',
+    description: 'صفحة تلوين كبيرة بالأبيض والأسود لقوس قزح فوق قرية بيئية مليئة بالعلوم. قوس قزح كبير يمتد فوق قرية تعمل بالشمس والرياح، مع شخصية علمية مغطاة بأوراق مع عدسة مكبرة ومطر ودورة ماء وألواح شمسية وتوربين رياح ومرصد ومنشور ومحطة طقس وضفدع في كل مكان.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'الحكاية الخيالية واليونيكورن',
+    collection: 'الخيال والمغامرة',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 سنة',
+    image: '/images/rainbow-eco-village-science.webp',
+    alt: 'Rainbow Eco Village Science giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/qfawc',
+    formats: 'SVG + PDF',
+    sizes: '3 × 1.5 قدم (90 × 45 سم)، 6 × 3 قدم، 8 × 4 قدم، 12 × 6 قدم'
+  },
+  {
+    id: 'unicorn-forest-school-numbers',
+    title: 'Unicorn Forest School Numbers',
+    description: 'صفحة تلوين كبيرة بالأبيض والأسود لمدرسة غابة وحيد قرن مع أرقام. وحيد قرن صغير يعد الأرقام في مدرسة غابة، مع سلحفاة تقرأ كتابا وضفادع تعزف موسيقى على أوراق زنبق الماء وأرانب على وسائد وبومة معلمة وغزال ووحيد قرن مجنح وأشكال في سحابة وعباد الشمس وسبورة في كل مكان.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'الحكاية الخيالية واليونيكورن',
+    collection: 'الخيال والمغامرة',
+    collectionSlug: 'fantasy-adventure',
+    age: '4-7',
+    ageLabel: '4-7 سنوات',
+    image: '/images/unicorn-forest-school-numbers.webp',
+    alt: 'Unicorn Forest School Numbers giant coloring poster for kids ages 4-7 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/9jgA8',
+    formats: 'SVG + PDF',
+    sizes: '3 × 1.5 قدم (90 × 45 سم)، 6 × 3 قدم، 8 × 4 قدم، 12 × 6 قدم'
+  },
+  {
+    id: 'seacorn-underwater-city',
+    title: 'Seacorn Underwater City',
+    description: 'صفحة تلوين كبيرة بالأبيض والأسود لوحيد قرن بحري يسبح عبر مدينة تحت الماء. وحيد قرن بحري مع قناع غوص يسبح عبر مدينة تحت البحر، مع بيوت مرجانية وبرج ساعة وغواصة صغيرة وأخطبوط وسلاحف وسمكة قرش وسفينة غارقة وزلاقة ملعب في كل مكان.',
+    category: 'mermaids',
+    categoryLabel: 'حوريات البحر',
+    collection: 'الخيال والمغامرة',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 سنة',
+    image: '/images/seacorn-underwater-city.webp',
+    alt: 'Seacorn Underwater City giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/yhCG9',
+    formats: 'SVG + PDF',
+    sizes: '3 × 1.5 قدم (90 × 45 سم)، 6 × 3 قدم، 8 × 4 قدم، 12 × 6 قدم'
+  },
+  {
+    id: 'unicorn-lantern-market-night',
+    title: 'Unicorn Lantern Market Night',
+    description: 'صفحة تلوين كبيرة بالأبيض والأسود لوحيد قرن في سوق فوانيس في الليل. وحيد قرن يمسك فانوسا مزخرفا في سوق ليلي مليء بفوانيس ورقية معلقة، مع قرد مع كرة بلورية ودب يطبخ وأرنب مع طبل وفأر طاه وأكشاك فاكهة وطعام ولافتات معلقة في كل مكان.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'الحكاية الخيالية واليونيكورن',
+    collection: 'الخيال والمغامرة',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 سنة',
+    image: '/images/unicorn-lantern-market-night.webp',
+    alt: 'Unicorn Lantern Market Night giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/QSKjx',
+    formats: 'SVG + PDF',
+    sizes: '3 × 1.5 قدم (90 × 45 سم)، 6 × 3 قدم، 8 × 4 قدم، 12 × 6 قدم'
+  },
+  {
+    id: 'ornate-unicorn-garden-bridge',
+    title: 'Ornate Unicorn Garden Bridge',
+    description: 'صفحة تلوين كبيرة بالأبيض والأسود لوحيد قرن مزخرف على جسر في حديقة زهور. وحيد قرن مع معطف مزخرف يقف على جسر خشبي فوق بركة في حديقة مليئة بالزهور، مع بوابات مزخرفة وحلزون وضفدع ويعسوب وعش طائر وشبكة عنكبوت وفطر في كل مكان.',
+    category: 'fairy-tale-unicorn',
+    categoryLabel: 'الحكاية الخيالية واليونيكورن',
+    collection: 'الخيال والمغامرة',
+    collectionSlug: 'fantasy-adventure',
+    age: '8-12',
+    ageLabel: '8-12 سنة',
+    image: '/images/ornate-unicorn-garden-bridge.webp',
+    alt: 'Ornate Unicorn Garden Bridge giant coloring poster for kids ages 8-12 (90 x 45 cm, 36 x 18 in)',
+    price: '1.00',
+    priceCurrency: 'USD',
+    payhipUrl: 'https://payhip.com/b/SNBuT',
+    formats: 'SVG + PDF',
+    sizes: '3 × 1.5 قدم (90 × 45 سم)، 6 × 3 قدم، 8 × 4 قدم، 12 × 6 قدم'
   }
 ];
 
@@ -17116,3 +17368,43 @@ if (typeof window !== 'undefined') {
   window.getProductsByCollection = getProductsByCollection;
   window.getProductsByAge = getProductsByAge;
 }
+
+/* Bulk printed pages — round green floating button (added 4 Dec 2026) */
+(function () {
+  var path = window.location.pathname || '';
+  var loc = 'en-us';
+  if (path.indexOf('/en-gb/') === 0) loc = 'en-gb';
+  else if (path.indexOf('/de/') === 0) loc = 'de';
+  else if (path.indexOf('/fr/') === 0) loc = 'fr';
+  else if (path.indexOf('/nl/') === 0) loc = 'nl';
+  else if (path.indexOf('/it/') === 0) loc = 'it';
+  else if (path.indexOf('/es/') === 0) loc = 'es';
+  else if (path.indexOf('/ar/') === 0) loc = 'ar';
+  var labels = {
+    'en-us': 'Bulk Print', 'en-gb': 'Bulk Print', 'de': 'Bulk-Druck',
+    'fr': 'Impression gros', 'nl': 'Bulk print', 'it': 'Stampa bulk',
+    'es': 'Impresion bulk', 'ar': 'طباعة بالجملة'
+  };
+  var titles = {
+    'en-us': 'Need printed pages in bulk? See bulk printing and shipping rates',
+    'en-gb': 'Need printed pages in bulk? See bulk printing and shipping rates',
+    'de': 'Gedruckte Seiten in großen Mengen? Großdruck und Versandpreise ansehen',
+    'fr': 'Besoin de pages imprimées en grande quantité ? Voir les tarifs',
+    'nl': 'Gedrukte pagina\'s in bulk nodig? Bekijk de tarieven',
+    'it': 'Hai bisogno di pagine stampate in grandi quantità? Vedi i prezzi',
+    'es': '¿Necesitas páginas impresas al por mayor? Ver precios',
+    'ar': 'هل تحتاج إلى صفحات مطبوعة بكميات كبيرة؟ شاهد الأسعار'
+  };
+  function addBtn() {
+    if (!document.body || document.querySelector('.bulk-float')) return;
+    var a = document.createElement('a');
+    a.href = 'bulk-printed-coloring-pages.html';
+    a.className = 'bulk-float';
+    a.textContent = labels[loc] || labels['en-us'];
+    a.setAttribute('aria-label', titles[loc] || titles['en-us']);
+    a.setAttribute('title', titles[loc] || titles['en-us']);
+    document.body.appendChild(a);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addBtn);
+  else addBtn();
+})();
