@@ -1,4 +1,4 @@
-/* AQWAGEL — Giant Coloring Posters. Digital downloads for USA, UK, Canada, Australia, Germany, France, Netherlands, Italy, Spain, UAE, Saudi Arabia. 8 languages: en-US, en-GB, de, fr, nl, it, es, ar. */
+/* AQWAGEL — Giant Coloring Pages. Digital downloads for USA, UK, Canada, Australia, Germany, France, Netherlands, Italy, Spain, UAE, Saudi Arabia. 8 languages: en-US, en-GB, de, fr, nl, it, es, ar. */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--orange:#f58220;--blue:#1f8acb;--green:#3aa655;--ink:#222;--muted:#666;--line:#e8e8e8;--bg:#fffaf2;--card:#fff}
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
