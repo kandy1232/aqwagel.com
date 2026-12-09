@@ -129,16 +129,21 @@
 <script src="products.js"></script>
 <script>
 function cardHTML(p) {
+  var isFree = p.price === '0.00';
+  var buyLabel = isFree ? 'Télécharger gratuitement' : 'Acheter — $1.00';
   var buy = p.payhipUrl
-    ? '<a class="buy" href="' + p.payhipUrl + '" target="_blank" rel="noopener">Acheter — $1.00</a>'
-    : '<a class="buy disabled" href="https://payhip.com/Aqwagel" target="_blank" rel="noopener">Acheter — $1.00</a>';
+    ? '<a class="buy" href="' + p.payhipUrl + '" target="_blank" rel="noopener">' + buyLabel + '</a>'
+    : '<a class="buy disabled" href="https://payhip.com/Aqwagel" target="_blank" rel="noopener">' + buyLabel + '</a>';
+  var priceRow = isFree
+    ? '<div class="price-row"><span class="price free">GRATUIT</span><span class="meta">Téléchargement instantané</span></div>'
+    : '<div class="price-row"><span class="price">$1.00 <small>USD</small></span><span class="meta">Téléchargement instantané</span></div>';
   return '<article class="card">'
     + '<img src="' + p.image + '" alt="' + p.alt + '" loading="lazy">'
     + '<div class="card-body"><h3>' + p.title + '</h3>'
     + '<div class="badges"><span class="badge">' + p.collection + '</span><span class="badge age">' + p.ageLabel + '</span></div>'
     + '<p>' + p.description + '</p>'
     + '<p class="meta">' + p.formats + ' · Impression : ' + p.sizes + '</p>'
-    + '<div class="price-row"><span class="price">$1.00 <small>USD</small></span><span class="meta">Téléchargement instantané</span></div>'
+    + priceRow
     + buy + '</div></article>';
 }
 (function () {
