@@ -106,6 +106,7 @@
   </div>
 </section>
 
+<!--SEO-HOW--><section class="container"><h2>How these giant coloring pages work</h2><p class="cat-intro">Every Construction &amp; Trucks design here is a giant coloring page: one huge black-and-white picture to print and color together. Download the printable PDF and SVG vector file, print at 3 x 1.5 ft (90 x 45 cm) up to 12 x 6 ft, and color with crayons, markers or paint. Each page is $1.00 USD and 50 pages on this site are free. <a href="/how-it-works.html">See how it works</a></p></section><!--/SEO-HOW-->
 <section class="faq container">
   <h2>Questions</h2>
   <details><summary>What do I get for $1.00?</summary><p>One giant coloring page as a PDF and an SVG vector file. Both are the same black-and-white page, ready to print at any 2:1 size.</p></details>
@@ -121,6 +122,7 @@
     <p>Giant coloring pages — instant digital downloads. $1.00 each.</p>
     <p>Email: <a href="mailto:info@aqwagel.com">info@aqwagel.com</a></p>
   </div>
+<!--SEO-FOOTER--><p class="trust-links"><a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/how-it-works.html">How it works</a> · <a href="/license.html">License</a></p><!--/SEO-FOOTER-->
 </footer>
 
 <script src="products.js"></script>
@@ -136,7 +138,7 @@ function cardHTML(p) {
     : '<div class="price-row"><span class="price">$1.00 <small>USD</small></span><span class="meta">Instant download</span></div>';
   return '<article class="card">'
     + '<img src="' + p.image + '" alt="' + p.alt + '" loading="lazy">'
-    + '<div class="card-body"><h3>' + p.title + '</h3>'
+    + '<div class="card-body"><h3><a href="/' + p.id + '.html">' + p.title + '</a></h3>'
     + '<div class="badges"><span class="badge">' + p.collection + '</span><span class="badge age">' + p.ageLabel + '</span></div>'
     + '<p>' + p.description + '</p>'
     + '<p class="meta">' + p.formats + ' · Prints ' + p.sizes + '</p>'
