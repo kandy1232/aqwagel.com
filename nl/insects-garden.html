@@ -106,6 +106,7 @@
   </div>
 </section>
 
+<!--SEO-HOW--><section class="container"><h2>Zo werken deze XXL kleurplaten</h2><p class="cat-intro">Elke plaat hier (Insects &amp; Garden) is een XXL kleurplaat: één enorm zwart-witbeeld om af te drukken en samen te kleuren. Download het printbare PDF- en SVG-vectorbestand, print van 90 x 45 cm tot 360 x 180 cm en kleur met kleurpotloden, stiften of verf. Elke plaat kost 1,00 USD en 50 platen op deze site zijn gratis. <a href="/nl/how-it-works.html">Zo werkt het</a></p></section><!--/SEO-HOW-->
 <section class="faq container">
   <h2>Vragen</h2>
   <details><summary>Wat krijg ik voor $1.00?</summary><p>Eén XXL kleurplaat als PDF- en SVG-vectorbestand. Beide tonen dezelfde zwart-witte plaat, klaar om te printen in elk 2:1-formaat.</p></details>
@@ -121,6 +122,7 @@
     <p>XXL kleurplaten — directe digitale downloads. $1.00 per stuk.</p>
     <p>E-mail: <a href="mailto:info@aqwagel.com">info@aqwagel.com</a></p>
   </div>
+<!--SEO-FOOTER--><p class="trust-links"><a href="/nl/about.html">Over ons</a> · <a href="/nl/contact.html">Contact</a> · <a href="/nl/how-it-works.html">Zo werkt het</a> · <a href="/nl/license.html">Licentie</a></p><!--/SEO-FOOTER-->
 </footer>
 
 <script src="products.js"></script>
@@ -136,7 +138,7 @@ function cardHTML(p) {
     : '<div class="price-row"><span class="price">$1.00 <small>USD</small></span><span class="meta">Directe download</span></div>';
   return '<article class="card">'
     + '<img src="' + p.image + '" alt="' + p.alt + '" loading="lazy">'
-    + '<div class="card-body"><h3>' + p.title + '</h3>'
+    + '<div class="card-body"><h3><a href="/' + p.id + '.html">' + p.title + '</a></h3>'
     + '<div class="badges"><span class="badge">' + p.collection + '</span><span class="badge age">' + p.ageLabel + '</span></div>'
     + '<p>' + p.description + '</p>'
     + '<p class="meta">' + p.formats + ' · Printformaat ' + p.sizes + '</p>'
