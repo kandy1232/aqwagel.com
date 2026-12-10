@@ -106,6 +106,7 @@
   </div>
 </section>
 
+<!--SEO-HOW--><section class="container"><h2>كيف تعمل صفحات التلوين الكبيرة هذه</h2><p class="cat-intro">كل تصميم هنا (Ramadan &amp; Eid) هو صفحة تلوين كبيرة: صورة ضخمة واحدة بالأبيض والأسود للطباعة والتلوين معًا. نزّل ملف PDF القابل للطباعة وملف متجهات SVG، واطبع من 90 × 45 سم حتى 360 × 180 سم، ولوّن بأقلام التلوين أو أقلام التحديد أو الألوان. كل صفحة بسعر 1.00 دولار أمريكي و50 صفحة في هذا الموقع مجانية. <a href="/ar/how-it-works.html">كيف يعمل</a></p></section><!--/SEO-HOW-->
 <section class="faq container">
   <h2>أسئلة</h2>
   <details><summary>ماذا أحصل مقابل $1.00؟</summary><p>صفحة تلوين كبيرة واحدة كملف PDF وملف متجه SVG. كلاهما يعرض نفس الصورة بالأبيض والأسود، جاهزة للطباعة بأي مقاس بنسبة 2:1.</p></details>
@@ -121,6 +122,7 @@
     <p>صفحات تلوين كبيرة — تنزيلات رقمية فورية. $1.00 لكل صفحة.</p>
     <p>البريد الإلكتروني: <a href="mailto:info@aqwagel.com">info@aqwagel.com</a></p>
   </div>
+<!--SEO-FOOTER--><p class="trust-links"><a href="/ar/about.html">حولنا</a> · <a href="/ar/contact.html">اتصل بنا</a> · <a href="/ar/how-it-works.html">كيف يعمل</a> · <a href="/ar/license.html">الترخيص</a></p><!--/SEO-FOOTER-->
 </footer>
 
 <script src="products.js"></script>
@@ -136,7 +138,7 @@ function cardHTML(p) {
     : '<div class="price-row"><span class="price">$1.00 <small>USD</small></span><span class="meta">تنزيل فوري</span></div>';
   return '<article class="card">'
     + '<img src="' + p.image + '" alt="' + p.alt + '" loading="lazy">'
-    + '<div class="card-body"><h3>' + p.title + '</h3>'
+    + '<div class="card-body"><h3><a href="/' + p.id + '.html">' + p.title + '</a></h3>'
     + '<div class="badges"><span class="badge">' + p.collection + '</span><span class="badge age">' + p.ageLabel + '</span></div>'
     + '<p>' + p.description + '</p>'
     + '<p class="meta">' + p.formats + ' · يطبع بمقاس ' + p.sizes + '</p>'
