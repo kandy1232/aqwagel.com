@@ -106,6 +106,7 @@
   </div>
 </section>
 
+<!--SEO-HOW--><section class="container"><h2>How these giant colouring pages work</h2><p class="cat-intro">Every World Map &amp; Landmarks design here is a giant colouring page: one huge black-and-white picture to print and colour together. Download the printable PDF and SVG vector file, print at 3 x 1.5 ft (90 x 45 cm) up to 12 x 6 ft, and colour with crayons, markers or paint. Each page is $1.00 USD and 50 pages on this site are free. <a href="/en-gb/how-it-works.html">See how it works</a></p></section><!--/SEO-HOW-->
 <section class="faq container">
   <h2>Questions</h2>
   <details><summary>What do I get for $1.00?</summary><p>One giant colouring page as a PDF and an SVG vector file. Both are the same black-and-white page, ready to print at any 2:1 size.</p></details>
@@ -121,6 +122,7 @@
     <p>Giant colouring pages — instant digital downloads. $1.00 each.</p>
     <p>Email: <a href="mailto:info@aqwagel.com">info@aqwagel.com</a></p>
   </div>
+<!--SEO-FOOTER--><p class="trust-links"><a href="/en-gb/about.html">About</a> · <a href="/en-gb/contact.html">Contact</a> · <a href="/en-gb/how-it-works.html">How it works</a> · <a href="/en-gb/license.html">Licence</a></p><!--/SEO-FOOTER-->
 </footer>
 
 <script src="products.js"></script>
@@ -136,7 +138,7 @@ function cardHTML(p) {
     : '<div class="price-row"><span class="price">$1.00 <small>USD</small></span><span class="meta">Instant download</span></div>';
   return '<article class="card">'
     + '<img src="' + p.image + '" alt="' + p.alt + '" loading="lazy">'
-    + '<div class="card-body"><h3>' + p.title + '</h3>'
+    + '<div class="card-body"><h3><a href="/' + p.id + '.html">' + p.title + '</a></h3>'
     + '<div class="badges"><span class="badge">' + p.collection + '</span><span class="badge age">' + p.ageLabel + '</span></div>'
     + '<p>' + p.description + '</p>'
     + '<p class="meta">' + p.formats + ' · Prints ' + p.sizes + '</p>'
