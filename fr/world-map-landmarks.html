@@ -106,6 +106,7 @@
   </div>
 </section>
 
+<!--SEO-HOW--><section class="container"><h2>Comment fonctionnent ces coloriages géants</h2><p class="cat-intro">Chaque dessin ici (World Map &amp; Landmarks) est un coloriage géant : une immense image en noir et blanc à imprimer et à colorier ensemble. Téléchargez le PDF imprimable et le fichier vectoriel SVG, imprimez de 90 x 45 cm à 360 x 180 cm, et coloriez aux crayons, feutres ou à la peinture. Chaque page coûte 1,00 USD et 50 pages du site sont gratuites. <a href="/fr/how-it-works.html">Comment ça marche</a></p></section><!--/SEO-HOW-->
 <section class="faq container">
   <h2>Questions</h2>
   <details><summary>Qu'est-ce que je reçois pour $1.00 ?</summary><p>Un coloriage géant en PDF et en fichier vectoriel SVG. Les deux montrent la même image en noir et blanc, prête à imprimer dans n'importe quelle taille 2:1.</p></details>
@@ -121,6 +122,7 @@
     <p>Coloriages géants — téléchargements numériques instantanés. $1.00 chacun.</p>
     <p>E-mail : <a href="mailto:info@aqwagel.com">info@aqwagel.com</a></p>
   </div>
+<!--SEO-FOOTER--><p class="trust-links"><a href="/fr/about.html">À propos</a> · <a href="/fr/contact.html">Contact</a> · <a href="/fr/how-it-works.html">Comment ça marche</a> · <a href="/fr/license.html">Licence</a></p><!--/SEO-FOOTER-->
 </footer>
 
 <script src="products.js"></script>
@@ -136,7 +138,7 @@ function cardHTML(p) {
     : '<div class="price-row"><span class="price">$1.00 <small>USD</small></span><span class="meta">Téléchargement instantané</span></div>';
   return '<article class="card">'
     + '<img src="' + p.image + '" alt="' + p.alt + '" loading="lazy">'
-    + '<div class="card-body"><h3>' + p.title + '</h3>'
+    + '<div class="card-body"><h3><a href="/' + p.id + '.html">' + p.title + '</a></h3>'
     + '<div class="badges"><span class="badge">' + p.collection + '</span><span class="badge age">' + p.ageLabel + '</span></div>'
     + '<p>' + p.description + '</p>'
     + '<p class="meta">' + p.formats + ' · Impression : ' + p.sizes + '</p>'
