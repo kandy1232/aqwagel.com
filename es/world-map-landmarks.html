@@ -52,6 +52,7 @@
       <a href="learning-fun.html" class="active">Aprender y Diversión</a>
       <a href="ages-4-7.html">4-7 años</a>
       <a href="ages-8-12.html">8-12 años</a>
+      <a href="free-coloring-pages.html">Gratis</a>
     </nav>
   </div>
 <nav class="lang" aria-label="Language">
@@ -90,7 +91,9 @@
     <h2 id="products-heading">Dibujos gigantes para colorear del mapa del mundo</h2>
     <p class="sub">Arte lineal en blanco y negro sobre blanco. Imprime en grande y colorea. Para España.</p>
     <p class="cat-intro">Dibujos gigantes para colorear del mapa del mundo convierten un mapa enorme con siete continentes, la Torre Eiffel, el Big Ben y las pirámides de Egipto en un viaje enorme por todo el planeta. Viaja por todo el mundo sin salir de casa con nuestros dibujos gigantes para colorear de mapas del mundo y monumentos famosos. Los niños colorean un mapa enorme del mundo con siete continentes, océanos, rosas de los vientos, ballenas y barcos de vela, y luego encuentran la Torre Eiffel en París, el Big Ben en Londres, la Gran Muralla China, las pirámides de Egipto, la Estatua de la Libertad en Nueva York, la Ópera de Sídney, el Coliseo de Roma y el Taj Mahal en la India. Cada escena está llena de animales, banderas, comidas y fiestas de todos los países, desde los pingüinos de la Antártida y los canguros de Australia hasta los globos aerostáticos sobre las montañas, los camellos del desierto y los cerezos en flor de Japón. Los contornos gruesos hacen que las costas, las torres, las cúpulas y los puentes sean fáciles de colorear, y el gran formato convierte la página en una exposición para la pared del aula, un juego de geografía o un tablero de sueños de viaje. Los niños aprenden dónde están los lugares, qué hace especial a cada país y lo grande y maravilloso que es nuestro planeta. Cada página cuesta solo $1.00 y es una descarga digital instantánea, así que puedes empezar a colorear pocos minutos después de comprarla. Recibes los archivos SVG + PDF incluidos, listos para imprimir en casa, en la escuela o en una imprenta. Imprime en los tamaños 3 x 1.5 ft (90 x 45 cm) up to 12 x 6 ft, en pequeño para la pared de un dormitorio o una exposición en clase, o en grande para cubrir toda una pared en una fiesta o un evento escolar. Los contornos negros gruesos son adecuados para los niños más pequeños de 4-7 años, mientras que las escenas detalladas ofrecen a los niños mayores de 8-12 años mucho por explorar, y cada página se puede imprimir una y otra vez.</p>
-    <div class="grid" id="productsGrid"></div>
+    <div class="grid" id="productsGrid"><!--SEO-WEEK1-CARDS-->
+<article class="card"><img src="/images/monster-egypt-adventure.webp" alt="Monster Egypt Adventure giant coloring page for kids ages 8-12 (90 x 45 cm, 36 x 18 in)" loading="lazy"><div class="card-body"><h3><a href="/monster-egypt-adventure.html">Monster Egypt Adventure</a></h3><div class="badges"><span class="badge">Aprender y Diversión</span><span class="badge age">8-12 años</span></div><div class="price-row"><span class="price free">GRATIS</span></div><a class="buy" href="https://payhip.com/b/U12jH" target="_blank" rel="noopener">Descargar gratis</a></div></article>
+<!--/SEO-WEEK1-CARDS--></div>
   </section>
 </main>
 
@@ -122,7 +125,7 @@
     <p>Dibujos gigantes para colorear — descargas digitales instantáneas. $1.00 cada uno.</p>
     <p>Correo: <a href="mailto:info@aqwagel.com">info@aqwagel.com</a></p>
   </div>
-<!--SEO-FOOTER--><p class="trust-links"><a href="/es/about.html">Sobre nosotros</a> · <a href="/es/contact.html">Contacto</a> · <a href="/es/how-it-works.html">Cómo funciona</a> · <a href="/es/license.html">Licencia</a></p><!--/SEO-FOOTER-->
+<!--SEO-FOOTER--><p class="trust-links"><a href="/es/free-coloring-pages.html">Gratis</a> · <a href="/es/about.html">Sobre nosotros</a> · <a href="/es/contact.html">Contacto</a> · <a href="/es/how-it-works.html">Cómo funciona</a> · <a href="/es/license.html">Licencia</a></p><!--/SEO-FOOTER-->
 </footer>
 
 <script src="products.js"></script>
@@ -152,6 +155,7 @@ function cardHTML(p) {
   var list = window.PRODUCTS;
   if (filter.indexOf('collection:') === 0) list = getProductsByCollection(filter.slice(11));
   else if (filter.indexOf('age:') === 0) list = getProductsByAge(filter.slice(4));
+  else if (filter === 'free') list = window.PRODUCTS.filter(function (p) { return p.price === '0.00'; });
   else if (filter !== 'all') list = getProductsByCategory(filter);
   grid.innerHTML = list.length ? list.map(cardHTML).join('') : '<p class="empty">Pronto habrá más dibujos gigantes para colorear. Vuelve pronto.</p>';
 })();
