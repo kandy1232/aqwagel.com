@@ -52,6 +52,7 @@
       <a href="learning-fun.html" class="active">Learning &amp; Fun</a>
       <a href="ages-4-7.html">Ages 4-7</a>
       <a href="ages-8-12.html">Ages 8-12</a>
+      <a href="free-coloring-pages.html">Free Pages</a>
     </nav>
   </div>
 <nav class="lang" aria-label="Language">
@@ -90,7 +91,9 @@
     <h2 id="products-heading">Giant world map colouring pages</h2>
     <p class="sub">Black-and-white line art on white. Print it big, colour it in. For the United Kingdom and Australia.</p>
     <p class="cat-intro">Giant World Map Colouring Pages turn the seven continents, oceans and famous landmarks into one huge picture to colour and learn from. Travel the whole world without leaving home with our giant colouring pages of world maps and famous landmarks. Children can colour a huge world map with seven continents, oceans, compass roses, whales, and sailing ships, then spot the Eiffel Tower in Paris, Big Ben in London, the Great Wall of China, the pyramids of Egypt, the Statue of Liberty in New York, the Sydney Opera House, the Colosseum in Rome, and the Taj Mahal in India. Each scene is packed with animals, flags, foods, and festivals from every country, from penguins in Antarctica and kangaroos in Australia to hot air balloons over mountains, camels in the desert, and cherry blossom trees in Japan. The bold outlines make coastlines, towers, domes, and bridges easy to colour, and the wide format turns the page into a classroom wall display, a geography game, or a travel dream board. Children learn where places are, what makes each country special, and how big and wonderful our planet is, all while filling the world with their favourite colours. Every page costs just $1.00 and is an instant digital download, so you can start colouring minutes after you buy it. You receive printable SVG + PDF files included, ready to print at home, at school, or at a print shop. Print at 3 x 1.5 ft (90 x 45 cm) up to 12 x 6 ft, small for a bedroom wall or a classroom display, or big enough to cover a whole wall for a party or a school event. The bold black outlines suit younger children ages 4-7, while the detailed scenes give older children ages 8-12 plenty to explore, and every page can be printed again and again.</p>
-    <div class="grid" id="productsGrid"></div>
+    <div class="grid" id="productsGrid"><!--SEO-WEEK1-CARDS-->
+<article class="card"><img src="/images/monster-egypt-adventure.webp" alt="Monster Egypt Adventure giant coloring page for kids ages 8-12 (90 x 45 cm, 36 x 18 in)" loading="lazy"><div class="card-body"><h3><a href="/monster-egypt-adventure.html">Monster Egypt Adventure</a></h3><div class="badges"><span class="badge">Learning &amp; Fun</span><span class="badge age">Ages 8-12</span></div><div class="price-row"><span class="price free">FREE</span></div><a class="buy" href="https://payhip.com/b/U12jH" target="_blank" rel="noopener">Download Free</a></div></article>
+<!--/SEO-WEEK1-CARDS--></div>
   </section>
 </main>
 
@@ -122,7 +125,7 @@
     <p>Giant colouring pages — instant digital downloads. $1.00 each.</p>
     <p>Email: <a href="mailto:info@aqwagel.com">info@aqwagel.com</a></p>
   </div>
-<!--SEO-FOOTER--><p class="trust-links"><a href="/en-gb/about.html">About</a> · <a href="/en-gb/contact.html">Contact</a> · <a href="/en-gb/how-it-works.html">How it works</a> · <a href="/en-gb/license.html">Licence</a></p><!--/SEO-FOOTER-->
+<!--SEO-FOOTER--><p class="trust-links"><a href="/en-gb/free-coloring-pages.html">Free Pages</a> · <a href="/en-gb/about.html">About</a> · <a href="/en-gb/contact.html">Contact</a> · <a href="/en-gb/how-it-works.html">How it works</a> · <a href="/en-gb/license.html">Licence</a></p><!--/SEO-FOOTER-->
 </footer>
 
 <script src="products.js"></script>
@@ -152,6 +155,7 @@ function cardHTML(p) {
   var list = window.PRODUCTS;
   if (filter.indexOf('collection:') === 0) list = getProductsByCollection(filter.slice(11));
   else if (filter.indexOf('age:') === 0) list = getProductsByAge(filter.slice(4));
+  else if (filter === 'free') list = window.PRODUCTS.filter(function (p) { return p.price === '0.00'; });
   else if (filter !== 'all') list = getProductsByCategory(filter);
   grid.innerHTML = list.length ? list.map(cardHTML).join('') : '<p class="empty">More colouring pages are coming soon. Check back soon.</p>';
 })();
